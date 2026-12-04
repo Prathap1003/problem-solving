@@ -322,6 +322,7 @@
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3798-largest-even-number](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3798-largest-even-number/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3931-check-adjacent-digit-differences/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -582,6 +583,7 @@
 | [2396-strictly-palindromic-number](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
