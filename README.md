@@ -304,6 +304,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2129-capitalize-the-title](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2129-capitalize-the-title/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2278-percentage-of-letter-in-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2278-percentage-of-letter-in-string/) | Easy |
 | [2315-count-asterisks](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2315-count-asterisks/) | Easy |
 | [2325-decode-the-message](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2325-decode-the-message/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2351-first-letter-to-appear-twice/) | Easy |
