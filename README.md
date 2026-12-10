@@ -78,6 +78,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2206-divide-array-into-equal-pairs/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
@@ -155,6 +156,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2206-divide-array-into-equal-pairs/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2325-decode-the-message](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2325-decode-the-message/) | Easy |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2351-first-letter-to-appear-twice/) | Easy |
@@ -356,6 +358,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2810-faulty-keyboard](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2810-faulty-keyboard/) | Easy |
