@@ -7,15 +7,13 @@ def valid(mid,time,total):
 class Solution:
     def minimumTime(self, time: list[int], totalTrips: int) -> int:
         l=1
-        r=1000000000000000
-        ans=0
+        r=min(time)*totalTrips
         while l<=r:
             mid=(l+r)//2
             if valid(mid,time,totalTrips):
                 l=mid+1
-                ans=max(ans,mid)
             else:
                 r=mid-1
-        return ans+1
+        return l
 
         
