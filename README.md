@@ -40,6 +40,7 @@
 | [0561-array-partition](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0643-maximum-average-subarray-i/) | Easy |
+| [0724-find-pivot-index](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0804-unique-morse-code-words/) | Easy |
 | [0832-flipping-an-image](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0832-flipping-an-image/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -672,6 +673,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
+| [0724-find-pivot-index](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
