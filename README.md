@@ -81,6 +81,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2187-minimum-time-to-complete-trips](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2187-minimum-time-to-complete-trips/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/2206-divide-array-into-equal-pairs/) | Easy |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
@@ -712,6 +713,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/1539-kth-missing-positive-number/) | Easy |
+| [2187-minimum-time-to-complete-trips](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2187-minimum-time-to-complete-trips/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
