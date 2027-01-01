@@ -44,6 +44,7 @@
 | [0605-can-place-flowers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0643-maximum-average-subarray-i/) | Easy |
 | [0724-find-pivot-index](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0804-unique-morse-code-words/) | Easy |
 | [0832-flipping-an-image](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0832-flipping-an-image/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -483,6 +484,7 @@
 | [0406-queue-reconstruction-by-height](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0406-queue-reconstruction-by-height/) | Medium |
 | [0506-relative-ranks](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0561-array-partition/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/1005-maximize-sum-of-array-after-k-negations/) | Easy |
