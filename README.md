@@ -147,6 +147,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3903-smallest-stable-index-i/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3925-concatenate-array-with-reverse/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4020-elevator-requests-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/4020-elevator-requests-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -203,6 +204,7 @@
 | [3731-find-missing-elements](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -576,6 +578,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3483-unique-3-digit-even-numbers/) | Easy |
 | [3765-complete-prime-number](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3765-complete-prime-number/) | Medium |
 | [3827-count-monobit-integers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3827-count-monobit-integers/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -702,6 +705,7 @@
 | [3028-ant-on-the-boundary](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3028-ant-on-the-boundary/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3903-smallest-stable-index-i/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -752,6 +756,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
