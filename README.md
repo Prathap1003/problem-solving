@@ -40,6 +40,7 @@
 | [0500-keyboard-row](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0500-keyboard-row/) | Easy |
 | [0506-relative-ranks](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0561-array-partition](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0643-maximum-average-subarray-i/) | Easy |
@@ -168,6 +169,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0500-keyboard-row](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0500-keyboard-row/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0804-unique-morse-code-words/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0904-fruit-into-baskets/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
@@ -702,6 +704,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0238-product-of-array-except-self/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
+| [0560-subarray-sum-equals-k](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
