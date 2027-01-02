@@ -149,6 +149,7 @@
 | [3925-concatenate-array-with-reverse](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3925-concatenate-array-with-reverse/) | Easy |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4020-elevator-requests-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/4020-elevator-requests-i/) | Easy |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/4061-minimum-queen-moves-to-reach-target/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -298,6 +299,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/4061-minimum-queen-moves-to-reach-target/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
