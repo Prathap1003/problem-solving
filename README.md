@@ -14,6 +14,7 @@
 | [0041-first-missing-positive](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Hard/0041-first-missing-positive/) | Hard |
 | [0046-permutations](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Hard/0051-n-queens/) | Hard |
+| [0053-maximum-subarray](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0053-maximum-subarray/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -488,6 +489,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0053-maximum-subarray/) | Medium |
 | [0190-reverse-bits](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0190-reverse-bits/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0240-search-a-2d-matrix-ii/) | Medium |
 ## Sorting
@@ -539,6 +541,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0022-generate-parentheses/) | Medium |
+| [0053-maximum-subarray](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
 | [0877-stone-game](https://github.com/Prathap1003/problem-solving/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
